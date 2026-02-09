@@ -28,5 +28,23 @@ ls
 The two Fasta files was transfered to the Exercise_1.
 ## 6. Create a nano script to count the number of fasta sequences in the files: script.sh
 ```
+nano script.sh
+```
+```
+#!/bin/bash
 
+echo "Counting  FASTA sequences"
+
+echo "Fasta_1.txt.txt"
+grep -c "^>" Fasta_1.txt.txt
+
+echo "Fasta_2.txt.txt"
+grep -c "^>" Fasta_2.txt.txt
+```
+Note: The script is from ChatGPT.
+## 7. Run the script: bash script.sh
+```
+bash script.sh
+```
+The result is Fasta_1 has 11 sequences and Fasta_2 has 4 sequences.
 
