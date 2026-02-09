@@ -25,6 +25,21 @@ blastp -query mgProteome.fasta -db zebrafish_db -out mg_vs_zebrafish.blastp.out 
 ```
 BLASTP was used to compare the peptide sequences against the zebrafish protein database.
 ## 9. Discussion
+BLASTP analysis revealed that multiple peptide sequences from mgProteome.fasta showed significant similarity to zebrafish proteins. For example, MG_002 matched several zebrafish RefSeq proteins (e.g., NP_997830.1) with sequence identity around 40–50% and E-values on the order of 10⁻⁹, indicating strong homology.
+## 10. Run the same commands using program "Diamond".
+```
+ml DIAMOND/2.1.15-GCC-13.3.0
+diamond version
+```
+DIAMOND was loaded using the module system.
+```
+diamond makedb --in zebrafish.1.protein.faa -d zebrafish_dmnd
+```
+A DIAMOND protein database was constructed using the same zebrafish protein FASTA file.
+```
+diamond blastp -q mgProteome.fasta -d zebrafish_dmnd -o mg_vs_zebrafish.diamond.out  -e 1e-5 -f 6 -p 4
+```
+DIAMOND BLASTP was performed using the same query sequences and parameters as BLASTP.
 
 
 
