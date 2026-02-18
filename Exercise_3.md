@@ -2,8 +2,7 @@
 
 ```
 nano script.sh
-```
-# # 
+``` 
 ```
 #!/bin/bash
 #SBATCH --job-name=fastqc_7774156_2
