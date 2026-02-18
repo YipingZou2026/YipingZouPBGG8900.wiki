@@ -1,10 +1,10 @@
 # # Run the Fastqc on the SRR7774156_2.fastq file using nano script and submit is as a batch
 
-``
+```
 nano script.sh
-``
+```
 # # 
-``
+```
 #!/bin/bash
 #SBATCH --job-name=fastqc_7774156_2
 #SBATCH --partition=batch
@@ -23,8 +23,8 @@ module load FastQC/0.12.1-Java-11
 
 mkdir -p results
 fastqc -t /scratch/yz44311/Exercise_3_SRA  results SRR7774156_2.fastq
-``
-## ## 
+```
+## Run the sbatch
 ``
 sbatch script.sh
 ``
