@@ -24,7 +24,7 @@ module load FastQC/0.12.1-Java-11
 mkdir -p results
 fastqc -t /scratch/yz44311/Exercise_3_SRA  results SRR7774156_2.fastq
 ```
-## Run the sbatch
+## Run the script
 ``
 sbatch script.sh
 ``
